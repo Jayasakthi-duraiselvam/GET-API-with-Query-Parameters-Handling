@@ -1,0 +1,12 @@
+{
+  "name": "backend-query-api",
+  "version": "1.0.0",
+  "description": "API demonstrating GET with query parameters (SDG 4 & 9)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
